@@ -1,4 +1,4 @@
-[SKILL.md](https://github.com/user-attachments/files/36865917/SKILL.md)
+
 ---
 name: yibu-yitu
 slug: yibu-yitu
